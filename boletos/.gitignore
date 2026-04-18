@@ -1,0 +1,25 @@
+# Configurações com credenciais — nunca versionar
+app/config/bolmolin.php
+app/config/permission.php
+app/config/application.ini
+app/config/communication.php
+app/config/framework_hashes.php
+app/config/install.ini
+app/config/installed.ini
+
+# Variáveis de ambiente
+.env
+.env.local
+
+# Credenciais FTP — nunca versionar
+script_ftp/.ftp-config
+
+# Arquivos temporários e gerados
+tmp/
+logs/
+app/output/
+files/documents/
+public/documents/
+
+# Dependências
+vendor/

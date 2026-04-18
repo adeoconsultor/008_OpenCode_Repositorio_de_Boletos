@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prévia — E-mail de Acesso Portal Molin</title>
+  <style>
+    /* ── Página de prévia (não faz parte do e-mail) ── */
+    body {
+      margin: 0;
+      padding: 30px;
+      background: #d0d4da;
+      font-family: Arial, sans-serif;
+    }
+
+    .preview-label {
+      max-width: 620px;
+      margin: 0 auto 10px;
+      font-size: 12px;
+      color: #555;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .preview-label span {
+      background: #f39c12;
+      color: #fff;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-weight: bold;
+      font-size: 11px;
+    }
+
+    .email-shell {
+      max-width: 620px;
+      margin: 0 auto;
+      background: #fff;
+      border-radius: 6px;
+      overflow: hidden;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.18);
+    }
+
+    /* ── Cabeçalho simulando cliente de e-mail ── */
+    .email-client-header {
+      background: #3a3a3a;
+      padding: 14px 20px;
+      color: #ccc;
+      font-size: 13px;
+    }
+
+    .email-client-header .subject {
+      color: #fff;
+      font-weight: bold;
+      font-size: 15px;
+      margin-bottom: 8px;
+    }
+
+    .email-client-header .meta {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      font-size: 12px;
+    }
+
+    .email-client-header .meta span strong {
+      color: #aaa;
+      min-width: 60px;
+      display: inline-block;
+    }
+
+    /* ── Corpo do e-mail (reproduz exatamente o gerado pelo ADVPL) ── */
+    .email-body {
+      padding: 0;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="preview-label">
+    <span>PRÉVIA — dados de exemplo</span>
+    Arquivo: xEnvPWD.prw → Static Function _sendEmailAcesso()
+  </div>
+
+  <div class="email-shell">
+
+    <!-- Cabeçalho simulado de cliente de e-mail -->
+    <div class="email-client-header">
+      <div class="subject">Molin - Seu acesso ao Portal de Boletos</div>
+      <div class="meta">
+        <div><span><strong>De:</strong></span> naoresponda@molin.com.br</div>
+        <div><span><strong>Para:</strong></span> financeiro@distribuidoraexemplo.com.br</div>
+        <div><span><strong>Data:</strong></span> 28/03/2026 09:14</div>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════════
+         CORPO DO E-MAIL — reproduz exatamente o HTML gerado
+         pelo ADVPL em xEnvPWD.prw (_sendEmailAcesso)
+         ═══════════════════════════════════════════════════════ -->
+    <div class="email-body">
+
+      <!DOCTYPE html>
+      <html><head><meta charset="UTF-8"></head><body>
+
+      <p>Prezado(a) DISTRIBUIDORA EXEMPLO LTDA,</p>
+
+      <p>Seu acesso ao <strong>Portal de Boletos Molin</strong> esta disponivel.
+      Utilize as credenciais abaixo para o primeiro acesso:</p>
+
+      <table border="1" cellpadding="10" cellspacing="0" style="border-collapse:collapse;">
+        <tr style="background:#f2f2f2;">
+          <td><strong>URL</strong></td>
+          <td><a href="https://boletos.molin.com.br">https://boletos.molin.com.br</a></td>
+        </tr>
+        <tr>
+          <td><strong>Login</strong></td>
+          <td>12345678</td>
+        </tr>
+        <tr>
+          <td><strong>Senha inicial</strong></td>
+          <td>12345</td>
+        </tr>
+      </table>
+
+      <br/>
+      <p>Recomendamos alterar a senha no primeiro acesso.</p>
+      <p>Em caso de duvidas, entre em contato com a Molin.</p>
+      <p>Atenciosamente,<br/><strong>Equipe Molin</strong></p>
+
+      </body></html>
+
+    </div>
+    <!-- fim corpo e-mail -->
+
+  </div>
+
+  <!-- Nota técnica abaixo da prévia -->
+  <div style="max-width:620px;margin:14px auto 0;font-size:11px;color:#666;line-height:1.6;">
+    <strong>Dados de exemplo usados nesta prévia:</strong><br>
+    Cliente: <code>DISTRIBUIDORA EXEMPLO LTDA</code> &nbsp;|&nbsp;
+    CNPJ: <code>12.345.678/0001-90</code><br>
+    Login = 8 primeiros dígitos do CNPJ: <code>12345678</code> &nbsp;|&nbsp;
+    Senha = 5 primeiros dígitos: <code>12345</code>
+  </div>
+
+</body>
+</html>
